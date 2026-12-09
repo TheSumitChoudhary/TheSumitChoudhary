@@ -10,8 +10,8 @@ I build software that solves practical problems, with an emphasis on reliability
 
 | Project | What it demonstrates | Status |
 | --- | --- | --- |
-| **[Stone OS](https://github.com/TheSumitChoudhary/stone-os)** | Native Ada operating system for AArch64, signed component updates, rollback recovery, and emulator regression tests. | Working on QEMU; native handset boot not yet verified. |
-| **[RestlessOS for Razr Fold](https://github.com/TheSumitChoudhary/restlessos-blanc)** | Reproducible Android 17 system-image preparation, Linux installer, firmware validation, and handset checks. | Device-tested preview; carrier activation still needs separate verification. |
+| **[Stone OS](https://github.com/TheSumitChoudhary/stone-os)** | Native Ada operating system for AArch64, signed component updates, rollback recovery, and emulator regression tests. | Emulator-tested prototype; CI passing on x86-64 and Arm64. Native handset boot not yet verified. |
+| **[RestlessOS for Razr Fold](https://github.com/TheSumitChoudhary/restlessos-blanc)** | Reproducible Android 17 system-image preparation, Linux installer, firmware validation, and handset checks. | Device-tested preview; carrier activation confirmed on the tested handset. |
 | **[Motorola Razr Fold / LineageOS](https://github.com/TheSumitChoudhary/android_device_motorola_blanc)** | Open-source contribution to per-panel refresh-rate policy, with measurements and a proposed build-time fix. | [Upstream PR #1](https://github.com/zorrobyte/android_device_motorola_blanc/pull/1); fresh-build test pending. |
 | **[PowerSpec Blue Breathing](https://github.com/TheSumitChoudhary/powerspec-blue-breathing)** | Linux hardware automation and troubleshooting that checks controller-reported versus physical behavior. | Documented on tested hardware; limitations are called out. |
 
