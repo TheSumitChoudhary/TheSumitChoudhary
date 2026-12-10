@@ -15,15 +15,15 @@ I build software that solves practical problems, with an emphasis on reliability
 | **[Motorola Razr Fold / LineageOS](https://github.com/TheSumitChoudhary/android_device_motorola_blanc)** | Open-source contribution to per-panel refresh-rate policy, with measurements and a proposed build-time fix. | [Upstream PR #1](https://github.com/zorrobyte/android_device_motorola_blanc/pull/1); fresh-build test pending. |
 | **[PowerSpec Blue Breathing](https://github.com/TheSumitChoudhary/powerspec-blue-breathing)** | Linux hardware automation and troubleshooting that checks controller-reported versus physical behavior. | Documented on tested hardware; limitations are called out. |
 
-## AI products
+## Financial services products
 
-I build AI-powered software for small businesses:
+Three products built for financial services firms looking to grow their pipeline, capture inbound enquiries, and improve their local market visibility.
 
-| Product | Focus |
+| Product | Business value |
 | --- | --- |
-| **[Reevia](https://reevia.app/)** | Voice AI receptionist and inbound call handling. |
-| **[Findor](https://findor.app/)** | Business lead discovery and outreach workflows. |
-| **[PinScore](https://pinscore.app/)** | Local search visibility and business ranking insights. |
+| **[Findor](https://findor.app/)** | Build a B2B prospecting pipeline: discover businesses, research relevant accounts, and review outreach before sending. |
+| **[Reevia](https://reevia.app/)** | Capture inbound enquiries and appointment requests with an AI receptionist, so financial professionals can focus on client work. |
+| **[PinScore](https://pinscore.app/)** | Measure Google Maps visibility and benchmark competing financial services offices to identify local growth opportunities. |
 
 ## AI agent skills
 
