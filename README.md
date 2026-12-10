@@ -17,7 +17,7 @@ I build software that solves practical problems, with an emphasis on reliability
 
 ## Financial services products
 
-Three products built for financial services firms looking to grow their pipeline, capture inbound enquiries, and improve their local market visibility.
+My product portfolio is focused on financial services firms looking to build their pipeline, capture inbound enquiries, and measure their local market visibility.
 
 | Product | Business value |
 | --- | --- |
