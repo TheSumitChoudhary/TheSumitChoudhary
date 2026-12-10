@@ -23,7 +23,7 @@ My product portfolio is focused on financial services firms looking to build the
 | --- | --- |
 | **[Findor](https://findor.app/)** | Build a B2B prospecting pipeline: discover businesses, research relevant accounts, and review outreach before sending. |
 | **[Reevia](https://reevia.app/)** | Capture inbound enquiries and appointment requests with an AI receptionist, so financial professionals can focus on client work. |
-| **[PinScore](https://pinscore.app/)** | Measure Google Maps visibility and benchmark competing financial services offices to identify local growth opportunities. |
+| **[PinScore](https://pinscore.app/)** | Compare financial services office locations against nearby matching businesses using open-directory proximity grids, to evaluate local competitive coverage. |
 
 ## AI agent skills
 
